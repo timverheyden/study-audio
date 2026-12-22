@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Sustainable finance PhD course</title>
+    <title>Sustainable Finance Frontier Seminar</title>
     <link>https://github.com/timverheyden/study-audio</link>
     <language>en</language>
     <copyright>Tim Verheyden</copyright>
-    <description>Unlisted lecture audio for a sustainable-finance PhD course. Paper-anchored. Slide videos are not in this feed. Not a public show.</description>
+    <description>Unlisted two-host research seminar across all 251 papers in the updated Sustainable Finance Zotero Research Intelligence library (December 2026): 1 Big Picture field map plus 10 deep area episodes (splitting Physical Climate Risk and Nature &amp; Biodiversity). Not a public show.</description>
     <itunes:author>Tim Verheyden</itunes:author>
-    <itunes:summary>Unlisted lecture audio for a sustainable-finance PhD course. Paper-anchored. Slide videos are not in this feed. Not a public show.</itunes:summary>
+    <itunes:summary>Unlisted two-host research seminar across all 251 papers in the updated Sustainable Finance Zotero Research Intelligence library (December 2026): 1 Big Picture field map plus 10 deep area episodes (splitting Physical Climate Risk and Nature &amp; Biodiversity). Not a public show.</itunes:summary>
     <itunes:owner>
       <itunes:name>Tim Verheyden</itunes:name>
     </itunes:owner>
@@ -15,135 +15,270 @@
     <itunes:block>Yes</itunes:block>
     <itunes:type>serial</itunes:type>
     <itunes:category text="Education"/>
-    <itunes:image href="https://raw.githubusercontent.com/timverheyden/study-audio/main/u/256b1260717e6a8e05e670aed84809d7/covers/faculty.jpg"/>
+    <itunes:image href="https://raw.githubusercontent.com/timverheyden/study-audio/main/u/256b1260717e6a8e05e670aed84809d7/covers/frontier-seminar.jpg"/>
     <atom:link href="https://raw.githubusercontent.com/timverheyden/study-audio/main/u/256b1260717e6a8e05e670aed84809d7/faculty.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Tue, 25 Aug 2026 16:38:50 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 11:45:56 GMT</lastBuildDate>
     <item>
-      <title>Lecture 10 — Beyond stocks</title>
-      <description>Session 10 of Sustainable finance PhD course. Public equity is not the whole field: multi-asset construction, institutional tilts, household beliefs, and honest claim language. The recording is not a substitute for reading the papers.</description>
-      <itunes:subtitle>Blitz et al. 3D investing; Pástor–Stambaugh–Taylor Green Tilts; Giglio et al. four facts about ESG beliefs; Pomorski. Four claims stay separate.</itunes:subtitle>
-      <guid isPermaLink="false">faculty-10-notebooklm-beyond-stocks-2026-08-25</guid>
-      <pubDate>Tue, 25 Aug 2026 16:38:50 GMT</pubDate>
-      <enclosure url="https://github.com/timverheyden/study-audio/releases/download/v1/faculty-10-beyond-stocks.m4a" type="audio/mp4" length="32639511"/>
-      <itunes:duration>00:16:54</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-      <itunes:episode>10</itunes:episode>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:title>Lecture 10 — Beyond stocks</itunes:title>
-    </item>
-    <item>
-      <title>Lecture 9 — Voice, votes, and why firms listen</title>
-      <description>Session 9 of Sustainable finance PhD course. Voice versus exit, and why a documented engagement outcome is the standard, not a cleaner portfolio. No Dimson–Karakaş–Li active-ownership paper was in the notebook for this recording. The recording is not a substitute for reading the papers.</description>
-      <itunes:subtitle>Broccardo–Hart–Zingales; Edmans The End of ESG; Pomorski. After exit’s arithmetic, when can voice change a decision.</itunes:subtitle>
-      <guid isPermaLink="false">faculty-09-notebooklm-voice-votes-2026-08-25</guid>
-      <pubDate>Tue, 25 Aug 2026 16:21:34 GMT</pubDate>
-      <enclosure url="https://github.com/timverheyden/study-audio/releases/download/v1/faculty-09-voice-votes.m4a" type="audio/mp4" length="33303860"/>
-      <itunes:duration>00:17:14</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-      <itunes:episode>9</itunes:episode>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:title>Lecture 9 — Voice, votes, and why firms listen</itunes:title>
-    </item>
-    <item>
-      <title>Lecture 8 — Impact elasticities and leakage</title>
-      <description>Session 8 of Sustainable finance PhD course. Why secondary-market decarbonisation usually changes the portfolio before the world, and where impact claims can survive a counterfactual. The recording is not a substitute for reading the papers.</description>
-      <itunes:subtitle>Broccardo–Hart–Zingales exit versus voice; Berk–van Binsbergen listed-market arithmetic; Edmans–Levit–Schneemeier socially responsible divestment. Pomorski.</itunes:subtitle>
-      <guid isPermaLink="false">faculty-08-notebooklm-impact-elasticities-2026-08-25</guid>
-      <pubDate>Tue, 25 Aug 2026 16:03:30 GMT</pubDate>
-      <enclosure url="https://github.com/timverheyden/study-audio/releases/download/v1/faculty-08-impact-elasticities.m4a" type="audio/mp4" length="39956434"/>
-      <itunes:duration>00:20:41</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-      <itunes:episode>8</itunes:episode>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:title>Lecture 8 — Impact elasticities and leakage</itunes:title>
-    </item>
-    <item>
-      <title>Lecture 7 — Building your own climate data</title>
-      <description>Session 7 of Sustainable finance PhD course. Point-in-time vintages, reported versus estimated emissions, and why restatements cannot enter a historical signal. The recording is not a substitute for reading the papers.</description>
-      <itunes:subtitle>Zhang (JF 2025) release-date discipline; Aswani–Raghunandan–Rajgopal estimated versus disclosed; Pomorski. A downloaded database is not 2016’s information set.</itunes:subtitle>
-      <guid isPermaLink="false">faculty-07-notebooklm-building-climate-data-2026-08-25</guid>
-      <pubDate>Tue, 25 Aug 2026 15:42:16 GMT</pubDate>
-      <enclosure url="https://github.com/timverheyden/study-audio/releases/download/v1/faculty-07-building-climate-data.m4a" type="audio/mp4" length="34132674"/>
-      <itunes:duration>00:17:41</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-      <itunes:episode>7</itunes:episode>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:title>Lecture 7 — Building your own climate data</itunes:title>
-    </item>
-    <item>
-      <title>Lecture 6 — Can ESG even be measured?</title>
-      <description>Session 6 of Sustainable finance PhD course. Ratings disagreement, measurement error, and why aggregate ESG scores are a fragile object. The recording is not a substitute for reading the papers.</description>
-      <itunes:subtitle>Avramov ESG rating uncertainty; Berg ESG confusion and returns; Pomorski. A composite score is not one economic variable.</itunes:subtitle>
-      <guid isPermaLink="false">faculty-06-notebooklm-can-esg-be-measured-2026-08-25</guid>
-      <pubDate>Tue, 25 Aug 2026 15:25:53 GMT</pubDate>
-      <enclosure url="https://github.com/timverheyden/study-audio/releases/download/v1/faculty-06-can-esg-be-measured.m4a" type="audio/mp4" length="36127963"/>
-      <itunes:duration>00:18:42</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-      <itunes:episode>6</itunes:episode>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:title>Lecture 6 — Can ESG even be measured?</itunes:title>
-    </item>
-    <item>
-      <title>Lecture 5 — The greenium</title>
-      <description>Session 5 of Sustainable finance PhD course. Preferences, expected versus realised green returns, institutional tilts, and flow-driven performance. D’Amico Bund-twin identification is not in this recording. The recording is not a substitute for reading the papers.</description>
-      <itunes:subtitle>Pástor–Stambaugh–Taylor equilibrium and review; Green Tilts; van der Beck flow-driven returns. Realised green performance is not expected return.</itunes:subtitle>
-      <guid isPermaLink="false">faculty-05-notebooklm-greenium-2026-08-25</guid>
-      <pubDate>Tue, 25 Aug 2026 15:10:16 GMT</pubDate>
-      <enclosure url="https://github.com/timverheyden/study-audio/releases/download/v1/faculty-05-greenium.m4a" type="audio/mp4" length="34488380"/>
-      <itunes:duration>00:17:51</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-      <itunes:episode>5</itunes:episode>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:title>Lecture 5 — The greenium</itunes:title>
-    </item>
-    <item>
-      <title>Lecture 4 — Carbon, cash flows, and the look-ahead trap</title>
-      <description>Session 4 of Sustainable finance PhD course. Look-ahead in carbon returns (Zhang), estimated versus disclosed emissions (Aswani et al.), cash-flow versus discount-rate (Pomorski). Recording is not a substitute for reading the papers.</description>
-      <itunes:subtitle>Zhang (JF 2025), Aswani–Raghunandan–Rajgopal (RoF 2024), Pomorski ch. 3. Carbon premium versus investable information set.</itunes:subtitle>
-      <guid isPermaLink="false">faculty-04-notebooklm-carbon-look-ahead-2026-08-25</guid>
-      <pubDate>Tue, 25 Aug 2026 14:53:12 GMT</pubDate>
-      <enclosure url="https://github.com/timverheyden/study-audio/releases/download/v1/faculty-04-carbon-look-ahead.m4a" type="audio/mp4" length="35746110"/>
-      <itunes:duration>00:18:30</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-      <itunes:episode>4</itunes:episode>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:title>Lecture 4 — Carbon, cash flows, and the look-ahead trap</itunes:title>
-    </item>
-    <item>
-      <title>Lecture 3 — Flows, not alpha</title>
-      <description>Seminar session on van der Beck Flow-Driven ESG Returns and Giglio et al. Four Facts. Not a substitute for reading the papers.</description>
-      <guid isPermaLink="false">faculty-03-notebooklm-flows-not-alpha-2026-08-25</guid>
-      <pubDate>Tue, 25 Aug 2026 08:07:10 GMT</pubDate>
-      <enclosure url="https://github.com/timverheyden/study-audio/releases/download/v1/faculty-03-flows-not-alpha.m4a" type="audio/mp4" length="43287144"/>
-      <itunes:duration>00:22:25</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-      <itunes:episode>3</itunes:episode>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:title>Lecture 3 — Flows, not alpha</itunes:title>
-    </item>
-    <item>
-      <title>Lecture 2 — ESG-integration and the ESG-efficient frontier</title>
-      <description>Seminar session on Pedersen–Fitzgibbons–Pomorski (ESG-efficient frontier) and Pastor–Stambaugh–Taylor Green Tilts. Not a substitute for reading the papers.</description>
-      <guid isPermaLink="false">faculty-02-notebooklm-esg-frontier-2026-08-25</guid>
-      <pubDate>Tue, 25 Aug 2026 07:53:36 GMT</pubDate>
-      <enclosure url="https://github.com/timverheyden/study-audio/releases/download/v1/faculty-02-esg-frontier.m4a" type="audio/mp4" length="43311797"/>
-      <itunes:duration>00:22:25</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-      <itunes:episode>2</itunes:episode>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:title>Lecture 2 — ESG-integration and the ESG-efficient frontier</itunes:title>
-    </item>
-    <item>
-      <title>Lecture 1: Value versus values</title>
-      <description>Starks JF 2023, Edmans The End of ESG, Pástor-Stambaugh-Taylor, Pomorski ch.1.</description>
-      <guid isPermaLink="false">faculty-01-notebooklm-starks-2026-08-24</guid>
-      <pubDate>Mon, 24 Aug 2026 13:29:50 GMT</pubDate>
-      <enclosure url="https://github.com/timverheyden/study-audio/releases/download/v1/faculty-01-notebooklm-starks.m4a" type="audio/mp4" length="49634810"/>
-      <itunes:duration>00:25:42</itunes:duration>
+      <title>Ep 00 — The Big Picture: Complete Architecture of Sustainable Finance Research (2026)</title>
+      <itunes:title>Ep 00 — The Big Picture: Complete Architecture of Sustainable Finance Research (2026)</itunes:title>
+      <itunes:subtitle>Starks (2023); Pástor et al. (2022); van der Beck (2026); Eskildsen et al. (2026); Eskildsen et al. (2026); Aswani et al. (2024). Alex and Claire step back to map all 251 papers across the 10 sustainable finance modules—unpacking the foundationa</itunes:subtitle>
+      <description>Alex and Claire step back to map all 251 papers across the 10 sustainable finance modules—unpacking the foundational taxonomy, the five empirical reckonings of 2021–2026, how the causal chain links preferences to asset prices to real-world abatement, and how to use this Zotero study hub on iPad.
+
+Chapters:
+1. The Master Taxonomy: Value, Values, Prices, and Impact: Why separating financial materiality from investor tastes, expected from realized returns, and portfolio footprints from counterfactual additionality prevents every classic ESG confusion (Starks, 2023) (Pástor et al., 2022) (Kolbel et al., 2020).
+2. Reckonings One and Two: Flow-Driven Returns, Carbon PIT Timing, and Measurement Noise: How the 167-year realized-return power bound, the global ICC greenium, vendor-estimated Trucost emissions, and point-in-time release dates overturned first-generation empirical ESG finance (Eskildsen et al., 2026) (Eskildsen et al., 2026) (Aswani et al., 2024) (Zhang, 2025).
+3. Reckoning Three: Credit Markets, Boundary Shifting, and Supply-Chain Washing: Why concave credit and option instruments price climate risk asymmetrically while corporate divestment, outsourcing, and selective supplier disclosure turn reallocation into the natural null (Seltzer et al., 2026) (Berg et al., 2026) (Shi et al., 2026).
+4. Reckoning Four: Physical Hazards, Insurance Frictions, and Multi-Dimensional Nature: Why fixed real assets price physical risk cleanly while multi-site equities tangle salience, adaptation, and facility-level measurement—and why biodiversity differs structurally from carbon (Bernstein et al., 2019) (Schimanski et al., 2026) (Garel et al., 2026) (Liu et al., 2026).
+5. Reckoning Five: Real Impact, Voting Plumbing, Carbon Taxes, and Your Study Map: Comparing the four-dollar implied green-finance wedge against statutory carbon pricing, green bank capital credibility, and targeted stewardship—plus the four-pass roadmap through all 10 modules (Berk &amp; van Binsbergen, 2025) (Pedersen, 2026) (Oehmke &amp; Opp, 2026) (Broccardo et al., 2022).
+
+Featured papers: Starks (2023); Pástor et al. (2022); van der Beck (2026); Eskildsen et al. (2026); Eskildsen et al. (2026); Aswani et al. (2024); Zhang (2025); Berg et al. (2022); Azarmsa &amp; Shapiro (2026); Seltzer et al. (2026); Berg et al. (2026); Schimanski et al. (2026); Garel et al. (2026); Berk &amp; van Binsbergen (2025); Hartzmark &amp; Shue (2026); Pedersen (2026); Oehmke &amp; Opp (2026).
+
+Study aid anchored in the Zotero Research Intelligence library; verify numbers against primary PDFs.</description>
+      <guid isPermaLink="false">frontier-seminar-overall-2026-12-22</guid>
+      <pubDate>Tue, 22 Dec 2026 08:00:00 GMT</pubDate>
+      <enclosure url="https://github.com/timverheyden/study-audio/releases/download/v2-2026-12/frontier-00-the-big-picture.mp3" type="audio/mpeg" length="24262519"/>
+      <itunes:duration>00:28:53</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
       <itunes:episode>1</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
-      <itunes:title>Lecture 1: Value versus values</itunes:title>
+    </item>
+    <item>
+      <title>Ep 01 — Returns &amp; Portfolios: Expected vs. Realized Returns, Carbon Premia, and Climate Benchmarks</title>
+      <itunes:title>Ep 01 — Returns &amp; Portfolios: Expected vs. Realized Returns, Carbon Premia, and Climate Benchmarks</itunes:title>
+      <itunes:subtitle>Pástor et al. (2022); Pástor et al. (2024); van der Beck (2026); Eskildsen et al. (2026); Eskildsen et al. (2026); D’Amico et al. (2026). Alex and Claire unpack why a decade of green stock outperformance reflects demand repricing and capital inf</itunes:subtitle>
+      <description>Alex and Claire unpack why a decade of green stock outperformance reflects demand repricing and capital inflows rather than high expected returns, dissect the point-in-time collapse of the carbon-level premium, and confront the live factor costs and engineering trade-offs of EU Paris-Aligned Benchmarks.
+
+Chapters:
+1. 1. The Great Green Paradox: Tastes, Shocks, and Flow-Driven Returns: Why green assets carry lower equilibrium expected returns yet outperformed during the 2010s climate-concern wave and $1.3 trillion institutional ESG inflow (Pástor et al., 2022) (Pástor et al., 2024) (van der Beck, 2026).
+2. 2. Measuring the True Greenium Across Equities and Sovereign Twins: Why realized return sorts require 167 years for statistical power, how holdings-based implied cost of capital pins down a −39 bps global equity greenium, and how term-structure modeling strips liquidity bias from German twin Bunds (Eskildsen et al., 2026) (Eskildsen et al., 2026) (D’Amico et al., 2026).
+3. 3. The Carbon-Premium Reckoning and Cross-Asset Pricing: How point-in-time vendor release dates and sales controls reverse the classic carbon-level premium, alongside new tests on scale gradients, taste-free risk pricing, carbon betas, and commodity biodiversity risk (Bolton &amp; Kacperczyk, 2021) (Zhang, 2025) (Kacperczyk, 2026) (Garleanu &amp; Pedersen, 2025) (Guidolin &amp; Pedio, 2026).
+4. 4. From the ESG-Efficient Frontier to Live EU Climate Benchmarks: Contrasting screening, 3D optimization, and tilting with live post-2020 EU PAB ETF underperformance, multifactor drag, and 120% active-weight dispersion across compliant benchmark designs (Pedersen et al., 2021) (Blitz et al., 2024) (Carta et al., 2024) (Leote de Carvalho &amp; Lagarde, 2025) (Schroeder, 2025).
+5. 5. Three Open Empirical Frontiers: Mapping the next decisive tests: joint point-in-time ICC and flow-adjusted carbon pricing, live EU benchmark rebalance price-pressure studies, and an ex ante taste-versus-carbon-beta horse race (Zhang, 2025) (Eskildsen et al., 2026) (Huij et al., 2026) (Leote de Carvalho &amp; Lagarde, 2025).
+
+Featured papers: Pástor et al. (2022); Pástor et al. (2024); van der Beck (2026); Eskildsen et al. (2026); Eskildsen et al. (2026); D’Amico et al. (2026); Bolton &amp; Kacperczyk (2021); Zhang (2025); Kacperczyk (2026); Garleanu &amp; Pedersen (2025); Guidolin &amp; Pedio (2026); Pedersen et al. (2021); Leote de Carvalho &amp; Lagarde (2025); Carta et al. (2024).
+
+Study aid anchored in the Zotero Research Intelligence library; verify numbers against primary PDFs.</description>
+      <guid isPermaLink="false">frontier-seminar-01-returns-and-portfolios-2026-12-22</guid>
+      <pubDate>Tue, 22 Dec 2026 09:00:00 GMT</pubDate>
+      <enclosure url="https://github.com/timverheyden/study-audio/releases/download/v2-2026-12/frontier-01-returns-and-portfolios.mp3" type="audio/mpeg" length="17946281"/>
+      <itunes:duration>00:21:22</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:episode>2</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Ep 02 — Risk &amp; Credit: Climate Tail Risk, Bond Spreads, CDS, Banks, and Sovereigns</title>
+      <itunes:title>Ep 02 — Risk &amp; Credit: Climate Tail Risk, Bond Spreads, CDS, Banks, and Sovereigns</itunes:title>
+      <itunes:subtitle>Seltzer et al. (2026); Ilhan et al. (2021); Sautner et al. (2023); Wang et al. (2026); Kacperczyk &amp; Peydró (2026); Giannetti et al. (2026). Alex and Claire dissect how climate and ESG risks transmit through corporate bonds, equity options, credi</itunes:subtitle>
+      <description>Alex and Claire dissect how climate and ESG risks transmit through corporate bonds, equity options, credit default swaps, bank loan books, labeled debt, and sovereign credit markets. Along the way, they unpack why asset volatility makes debt a sharper diagnostic than equity, why greening bank portfolios fails to decarbonize borrowers, and where liquidity adjustments and rating-versus-spread puzzles define the next research frontier.
+
+Chapters:
+1. Act 1: Structural Credit Mechanics, Policy Shocks, and Option Tail Risk: Examines Merton's volatility-versus-asset-value channel in corporate bonds around Paris alongside option-implied carbon tail risk and within-industry earnings-call exposure (Seltzer et al., 2026), (Ilhan et al., 2021), (Sautner et al., 2023), (Engle et al., 2020).
+2. Act 2: Asymmetric CDS Repricing and the Rating-Versus-Spread Puzzle: Explores why 5-year CDS spreads widen asymmetrically on ESG downgrades, why bond spreads reverse while agency ratings stay depressed, and why voluntary disclosure carries the opposite sign of verified emissions (Wang et al., 2026), (Seltzer et al., 2026), (Ramos-García et al., 2026), (Mazzarano et al., 2026).
+3. Act 3: Bank Balance Sheets, Glossy Disclosures, and Leverage Frictions: Contrasts SBTi credit contraction, euro-area glossy green lending, and Y-14 transition exposure bounds against the 40% corporate leverage barrier to real EU ETS abatement (Kacperczyk &amp; Peydró, 2026), (Giannetti et al., 2026), (Jung et al., 2026), (Vozian et al., 2026), (De Nederlandsche Bank, 2018).
+4. Act 4: Green Bonds, Sustainability-Linked Debt, and the Liquidity Test: Reconciles classic green-bond signaling with liquidity-adjusted vanishing greeniums, no-arbitrage sustainability-linked bond pricing, and opaque sustainability-linked loan greenwashing (Flammer, 2021), (Aswani &amp; Rajgopal, 2026), (Feldhutter et al., 2024), (Kim et al., 2025).
+5. Act 5: Sovereign Spillovers and Open Frontier Tests: Compares observed sovereign yields against value-chain rating spillovers and NGFS simulations before laying out the sharpest discriminating tests for future credit research (Anyfantaki et al., 2025), (Rischen &amp; Hagen, 2026), (Burke et al., 2026), (Billio et al., 2026).
+
+Featured papers: Seltzer et al. (2026); Ilhan et al. (2021); Sautner et al. (2023); Wang et al. (2026); Kacperczyk &amp; Peydró (2026); Giannetti et al. (2026); Jung et al. (2026); Vozian et al. (2026); Flammer (2021); Aswani &amp; Rajgopal (2026); Feldhutter et al. (2024); Rischen &amp; Hagen (2026).
+
+Study aid anchored in the Zotero Research Intelligence library; verify numbers against primary PDFs.</description>
+      <guid isPermaLink="false">frontier-seminar-02-risk-and-credit-2026-12-22</guid>
+      <pubDate>Tue, 22 Dec 2026 10:00:00 GMT</pubDate>
+      <enclosure url="https://github.com/timverheyden/study-audio/releases/download/v2-2026-12/frontier-02-risk-and-credit.mp3" type="audio/mpeg" length="17241899"/>
+      <itunes:duration>00:20:32</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:episode>3</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Ep 03 — Preferences &amp; Flows: Warm Glow, Salient Labels, Beliefs, and Flow-Driven Markets</title>
+      <itunes:title>Ep 03 — Preferences &amp; Flows: Warm Glow, Salient Labels, Beliefs, and Flow-Driven Markets</itunes:title>
+      <itunes:subtitle>Starks (2023); Pástor et al. (2021); Pástor et al. (2022); Hartzmark &amp; Sussman (2019); Rzeźnik et al. (2026); Fisman et al. (2026). A deep-dive seminar exploring why investor tastes, quantitative transition beliefs, and salient sustainability la</itunes:subtitle>
+      <description>A deep-dive seminar exploring why investor tastes, quantitative transition beliefs, and salient sustainability labels reshape capital flows and generate temporary price pressure without permanent green premia. Across five acts, Alex and Claire dissect equilibrium green returns, label shocks, warm-glow scope insensitivity, institutional window dressing and carbon home bias, and new experimental links between portfolios, politics, and consumer markets.
+
+Chapters:
+1. Act 1: The Paradox of Green Returns and Value versus Values: Unpacks Starks' value-versus-values taxonomy and shows how unexpected climate-concern shocks explain why green assets outperformed in the 2010s despite lower equilibrium expected returns (Starks, 2023) (Pástor et al., 2021) (Pástor et al., 2022) (Beck et al., 2026).
+2. Act 2: Salient Labels, Mechanical Shocks, and Real-Time Pollution: Examines how Morningstar globes, Sustainalytics' scale inversion, Indian air-quality monitors, and fund-family launches move massive flows and prices without cash-flow news (Hartzmark &amp; Sussman, 2019) (Rzeźnik et al., 2026) (Fisman et al., 2026) (Ma et al., 2026).
+3. Act 3: Warm Glow, Scope Insensitivity, and the Belief Revolution: Contrasts warm-glow insensitivity to carbon magnitude in financial and grocery field experiments against administrative and survey evidence showing return beliefs govern green equity demand (Heeb et al., 2023) (Rodemeier, 2026) (Giglio et al., 2025) (Aron-Dine et al., 2024) (Ceccarelli &amp; Ramelli, 2026).
+4. Act 4: Asymmetry, Green Window Dressing, and Institutional Realities: Analyzes harm-aversion asymmetry, quarter-end ESG beta inflation, patient yet incident-sensitive long-horizon institutions, binding pension votes, and global carbon home bias (Humphrey et al., 2026) (Parise &amp; Rubin, 2025) (Starks et al., 2026) (Bolton et al., 2026) (Bauer et al., 2021).
+5. Act 5: Politics, Financial Learning, Coupled Markets, and the Open Frontier: Reviews experimental refutations of moral-licensing crowd-out, learning effects from owning energy equities, coordinated divestment-and-boycott equilibrium theory, and the sharpest open empirical tests ahead (Heeb et al., 2026) (Hanlon et al., 2026) (Hakenes &amp; Schliephake, 2026).
+
+Featured papers: Starks (2023); Pástor et al. (2021); Pástor et al. (2022); Hartzmark &amp; Sussman (2019); Rzeźnik et al. (2026); Fisman et al. (2026); Heeb et al. (2023); Rodemeier (2026); Giglio et al. (2025); Ceccarelli &amp; Ramelli (2026); Parise &amp; Rubin (2025); Starks et al. (2026); Heeb et al. (2026).
+
+Study aid anchored in the Zotero Research Intelligence library; verify numbers against primary PDFs.</description>
+      <guid isPermaLink="false">frontier-seminar-03-preferences-and-flows-2026-12-22</guid>
+      <pubDate>Tue, 22 Dec 2026 11:00:00 GMT</pubDate>
+      <enclosure url="https://github.com/timverheyden/study-audio/releases/download/v2-2026-12/frontier-03-preferences-and-flows.mp3" type="audio/mpeg" length="15608991"/>
+      <itunes:duration>00:18:35</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:episode>4</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Ep 04 — Companies &amp; Supply Chains: Shock Propagation, Supply-Chain Washing, and Reallocation vs. Abatement</title>
+      <itunes:title>Ep 04 — Companies &amp; Supply Chains: Shock Propagation, Supply-Chain Washing, and Reallocation vs. Abatement</itunes:title>
+      <itunes:subtitle>Barrot &amp; Sauvagnat (2016); Lin et al. (2025); Shi et al. (2026); Jing et al. (2026); Bisetti et al. (2026); Kim et al. (2026). This seminar conversation traces how sustainability shocks, disclosure mandates, and carbon commitments travel across </itunes:subtitle>
+      <description>This seminar conversation traces how sustainability shocks, disclosure mandates, and carbon commitments travel across production networks—and why observed supplier lists routinely mislead investors and researchers. From natural-disaster amplification and 4.68% supplier-incident alphas to customs trade cuts, satellite-measured oil flaring, and Scope 3 accounting gaps, we separate genuine within-plant abatement from strategic disclosure and reallocation.
+
+Chapters:
+1. Act 1: Input Specificity, Shock Propagation &amp; Delayed ESG Pricing: Natural disasters propagate through relationship-specific inputs to multiply supplier losses downstream Barrot &amp; Sauvagnat (2016), while supplier ESG incidents predict weaker customer profitability and a 4.68% annualized alpha that decays within a year Lin et al. (2025).
+2. Act 2: Supply-Chain Washing vs. Mandatory Financial Visibility: Customers strategically over-disclose greener suppliers in promotional filings Shi et al. (2026), whereas mandatory financial segment disclosure under SFAS 131 forces real 29% to 41% plant-level toxic cuts without any environmental cap Jing et al. (2026).
+3. Act 3: Investor Trade Pressure, Demand Signals &amp; Real Options: E&amp;S-sensitive investors drive 31.8% maritime import cuts after supplier incidents Bisetti et al. (2026) and customer targets lift supplier climate contracts Kim et al. (2026), yet environmental political risk keeps irreversible green capital expenditure on hold Gustafson et al. (2026).
+4. Act 4: Reallocation, Divestiture Leakage &amp; the Scope 3 Measurement Gap: Divestiture leakage doubles flaring on transferred African oil blocks Chang et al. (2026), cross-firm reallocation drives short-run EU ETS reductions Butters et al. (2026), and coarse intensities inflate Toyota's network Scope 3 by up to 190% Wang et al. (2026).
+
+Featured papers: Barrot &amp; Sauvagnat (2016); Lin et al. (2025); Shi et al. (2026); Jing et al. (2026); Bisetti et al. (2026); Kim et al. (2026); Gustafson et al. (2026); Chang et al. (2026); Butters et al. (2026); Wang et al. (2026).
+
+Study aid anchored in the Zotero Research Intelligence library; verify numbers against primary PDFs.</description>
+      <guid isPermaLink="false">frontier-seminar-04-companies-and-supply-chains-2026-12-22</guid>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 GMT</pubDate>
+      <enclosure url="https://github.com/timverheyden/study-audio/releases/download/v2-2026-12/frontier-04-companies-and-supply-chains.mp3" type="audio/mpeg" length="15358494"/>
+      <itunes:duration>00:18:17</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:episode>5</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Ep 05 — Data &amp; Measurement: Aggregate Confusion, Vendor Incentives, Carbon Vintages, and Hidden Scope 3</title>
+      <itunes:title>Ep 05 — Data &amp; Measurement: Aggregate Confusion, Vendor Incentives, Carbon Vintages, and Hidden Scope 3</itunes:title>
+      <itunes:subtitle>Berg et al. (2022); Berg et al. (2024); Avramov et al. (2022); Azarmsa &amp; Shapiro (2026); Agrawal et al. (2026); Rzeźnik et al. (2026). Alex and Claire dissect why measurement design is half the economic hypothesis in sustainable finance, moving </itunes:subtitle>
+      <description>Alex and Claire dissect why measurement design is half the economic hypothesis in sustainable finance, moving from aggregate confusion and equilibrium rater specialization to index-licensing bias, scale inversions, and silent Refinitiv restatements. They then unpack the carbon accounting pipeline—vendor estimates versus disclosed emissions, accrual-style assurance, EVIC denominator noise, volatile Scope 3 benchmark shocks, and dueling transition-risk news horse races—before distilling a strict empirical playbook.
+
+Chapters:
+1. 1. Aggregate Confusion, Noise, and Why Disagreement Can Maximize Surplus: Unpacks the 56% measurement decomposition (Berg et al., 2022), 2.1x IV attenuation (Berg et al., 2024), uncertainty-gated brown-minus-green returns (Avramov et al., 2022), and equilibrium rater specialization (Azarmsa &amp; Shapiro, 2026).
+2. 2. Index-Licensing Incentives, Scale Inversions, and Silent Restatements: Examines return-tracking gaps at index-licensing raters (Agrawal et al., 2026), temporary retail price pressure from Sustainalytics' scale flip (Rzeźnik et al., 2026), and multi-year Refinitiv backfilling (Kräussl et al., 2025).
+3. 3. Carbon as Accounting: Vendor Estimates, Assurance, and Legal Boundaries: Contrasts sales-driven Trucost estimates with the firm-disclosed carbon null (Aswani et al., 2024), accrual-style Abnormal Emissions and EU NFRD assurance (Gipper et al., 2026), and facility-level EU ETS boundaries (Roth et al., 2026).
+4. 4. EVIC Bumps, Scope 3 Benchmark Shocks, and Transition-Risk Horse Races: Explores EVIC intensity disconnects (Ducoulombier &amp; Liu, 2021), Scope 3 Paris-aligned benchmark turnover (Pillai et al., 2025), and the green-leg versus brown-leg clash across transition-risk metrics and news indices (Fliegel, 2026) (Maeso &amp; O’Kane, 2023).
+5. 5. The Measurement Playbook and Invalid Empirical Shortcuts: Synthesizes non-negotiable standards—point-in-time vintages (Kräussl et al., 2025), disclosed-versus-estimated splits (Aswani et al., 2024), and avoiding backfilled materiality maps (Khan et al., 2016) (Freiberg et al., 2020).
+
+Featured papers: Berg et al. (2022); Berg et al. (2024); Avramov et al. (2022); Azarmsa &amp; Shapiro (2026); Agrawal et al. (2026); Rzeźnik et al. (2026); Kräussl et al. (2025); Aswani et al. (2024); Gipper et al. (2026); Pillai et al. (2025); Ducoulombier &amp; Liu (2021); Fliegel (2026); Maeso &amp; O’Kane (2023).
+
+Study aid anchored in the Zotero Research Intelligence library; verify numbers against primary PDFs.</description>
+      <guid isPermaLink="false">frontier-seminar-05-data-and-measurement-2026-12-22</guid>
+      <pubDate>Tue, 22 Dec 2026 13:00:00 GMT</pubDate>
+      <enclosure url="https://github.com/timverheyden/study-audio/releases/download/v2-2026-12/frontier-05-data-and-measurement.mp3" type="audio/mpeg" length="17049920"/>
+      <itunes:duration>00:20:18</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:episode>6</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Ep 06 — Climate Transition: Pledges vs. Plants, Divestment Leakage, and Carbon Policy Pricing</title>
+      <itunes:title>Ep 06 — Climate Transition: Pledges vs. Plants, Divestment Leakage, and Carbon Policy Pricing</itunes:title>
+      <itunes:subtitle>Kampmann et al. (2026); Klein et al. (2026); Jiang et al. (2025); Bauer et al. (2026); Jiang et al. (2025); Berg et al. (2026). Alex and Claire dissect what separates genuine operational decarbonization from corporate accounting optics across ni</itunes:subtitle>
+      <description>Alex and Claire dissect what separates genuine operational decarbonization from corporate accounting optics across nineteen empirical studies. They contrast plant-level lock-in and silent target disappearances with divestment leakage, EU carbon-allowance pricing, U.S. Carbon Overhang, and the puzzling split between Carbon VIX investment delay and regulatory-uncertainty patenting.
+
+Chapters:
+1. Act I: Pledges, Disappearing Targets, and Plant-Level Lock-In: Why corporate transition promises diverge sharply from engineering asset timelines, mid-term 2035 alignment, and unpunished target failures (Kampmann et al., 2026) (Klein et al., 2026) (Jiang et al., 2025).
+2. Act II: Boundary Arbitrage — Divestment Leakage vs. Pollution Outsourcing: How investor pressure shifts 369 million tonnes of CO2e to private buyers and pushes direct pollution into upstream supply chains, complicating the 14% post-pledge emissions decline (Berg et al., 2026) (Yan et al., 2026) (Bauer et al., 2026) (Jiang et al., 2025).
+3. Act III: Carbon Pricing, Free Allowances, and Corporate Carbon Overhang: How EU ETS paid intensity, free-allocation shields, non-ETS event-day surprises, and $3.58 trillion in U.S. Carbon Overhang reprice corporate equities (Millischer et al., 2022) (Evdokimova &amp; Millischer, 2025) (Hengge et al., 2023) (Ahn et al., 2025) (Pástor et al., 2024).
+4. Act IV: Policy Uncertainty, Green Innovation, and Renewable Volatility: Why Carbon VIX delays physical abatement while U.S. regulatory uncertainty lifts green patent counts, and how countercyclical green duration and 39% renewable asset volatility reshape capital allocation (Fuchs et al., 2026) (Wang, 2026) (Känzig et al., 2026) (Hong et al., 2025).
+5. Act V: Methodological Playbook and the Open Research Frontier: What referee-proof transition research requires—from fixed-boundary facility tracking to engineering-dated financing shocks and high-dimensional climate hedging (Kampmann et al., 2026) (Gormsen et al., 2024) (Laurs et al., 2026) (Nard et al., 2024).
+
+Featured papers: Kampmann et al. (2026); Klein et al. (2026); Jiang et al. (2025); Bauer et al. (2026); Jiang et al. (2025); Berg et al. (2026); Yan et al. (2026); Millischer et al. (2022); Evdokimova &amp; Millischer (2025); Hengge et al. (2023); Ahn et al. (2025); Fuchs et al. (2026); Wang (2026).
+
+Study aid anchored in the Zotero Research Intelligence library; verify numbers against primary PDFs.</description>
+      <guid isPermaLink="false">frontier-seminar-06-climate-transition-2026-12-22</guid>
+      <pubDate>Tue, 22 Dec 2026 14:00:00 GMT</pubDate>
+      <enclosure url="https://github.com/timverheyden/study-audio/releases/download/v2-2026-12/frontier-06-climate-transition.mp3" type="audio/mpeg" length="16972744"/>
+      <itunes:duration>00:20:12</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:episode>7</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Ep 07 — Physical Climate Risk: Hurricanes, Heat Stress, Insurance Frictions, and Adaptation Pricing</title>
+      <itunes:title>Ep 07 — Physical Climate Risk: Hurricanes, Heat Stress, Insurance Frictions, and Adaptation Pricing</itunes:title>
+      <itunes:subtitle>Hong et al. (2020); Bernstein et al. (2019); Liu et al. (2026); Oh et al. (2022); Painter (2020); Correa et al. (2026). A seminar deep dive into how physical climate hazards reprice coastal real estate, municipal and bank credit, insurance marke</itunes:subtitle>
+      <description>A seminar deep dive into how physical climate hazards reprice coastal real estate, municipal and bank credit, insurance markets, options, and global equities. Alex and Claire dissect the field's sharpest empirical tensions—from heat-stress nulls and hurricane reversals to SEC-disclosed damage, supply-chain switching, and macro-finance climate calibration.
+
+Chapters:
+1. Act 1: Pricing the Coast — Real Estate, Natural Protection, and Municipal Debt: Unpacks how coastal property fixed effects, natural mangrove protection, and long-term municipal bond maturities isolate physical-risk discounts from beach amenities (Bernstein et al., 2019), (Liu et al., 2026), (Painter, 2020).
+2. Act 2: Insurance Regulation, Credit Spillovers, and Bank Belief Updating: Examines how state insurance rate suppression cross-subsidizes climate losses across borders while hurricanes trigger forward-looking spread hikes on unhit bank borrowers and insurer-held municipal bonds (Oh et al., 2022), (Correa et al., 2026), (Zhou, 2026).
+3. Act 3: Heat Stress, Firm Fundamentals, and the Earnings-Surprise Debate: Reconciles U.S. establishment-level zero average heat effects and industry-quarter cancellation with global operating-income drops, analyst forecast errors, and temperature-variability premia (Addoum et al., 2020), (Addoum et al., 2023), (Pankratz et al., 2023).
+4. Act 4: Hurricanes in Options and Stocks — Overreaction, Underreaction, or Uncertainty Resolution?: Contrasts salience-driven mutual fund selling and post-disaster equity reversals against option volatility underreaction, storm-loss betas, and rational uncertainty resolution upon filing disclosure (Kruttli et al., 2025), (Huynh &amp; Xia, 2023), (Zhang &amp; Chen, 2026).
+5. Act 5: Disclosed Harm, Supply Chains, Corporate Adaptation, and the Macro Frontier: Synthesizes SEC-disclosed weather losses, supply-chain termination and replacement, text-extracted corporate adaptation, and order-of-magnitude larger global macro-finance damage estimates (Schimanski et al., 2026), (Schimanski, 2026), (Pankratz &amp; Schiller, 2024), (Bilal &amp; Känzig, 2024).
+
+Featured papers: Hong et al. (2020); Bernstein et al. (2019); Liu et al. (2026); Oh et al. (2022); Painter (2020); Correa et al. (2026); Kruttli et al. (2025); Huynh &amp; Xia (2023); Alok et al. (2020); Zhang &amp; Chen (2026); Pankratz et al. (2023); Addoum et al. (2023); Schimanski et al. (2026); Schimanski (2026); Pankratz &amp; Schiller (2024).
+
+Study aid anchored in the Zotero Research Intelligence library; verify numbers against primary PDFs.</description>
+      <guid isPermaLink="false">frontier-seminar-07a-physical-risk-2026-12-22</guid>
+      <pubDate>Tue, 22 Dec 2026 15:00:00 GMT</pubDate>
+      <enclosure url="https://github.com/timverheyden/study-audio/releases/download/v2-2026-12/frontier-07-physical-risk.mp3" type="audio/mpeg" length="16897413"/>
+      <itunes:duration>00:20:07</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:episode>8</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Ep 08 — Nature &amp; Biodiversity: Dependence vs. Impact, Mangroves, Commodities, and Project Finance</title>
+      <itunes:title>Ep 08 — Nature &amp; Biodiversity: Dependence vs. Impact, Mangroves, Commodities, and Project Finance</itunes:title>
+      <itunes:subtitle>Giglio et al. (2024); Giglio et al. (2025); Giglio et al. (2026); Garel et al. (2026); Garel et al. (2024); Guidolin &amp; Pedio (2026). Alex and Claire dissect why biodiversity risk cannot be reduced to carbon metrics, walking through concave ecosy</itunes:subtitle>
+      <description>Alex and Claire dissect why biodiversity risk cannot be reduced to carbon metrics, walking through concave ecosystem fragility, the four-way split between dependence, impact, regulation, and natural protection, and empirical evidence across equities, agricultural commodities, bonds, coastal housing, industrial plants, and syndicated loans. They close by examining whether European Union conservation grants halt biodiversity loss and outlining the four sharpest open empirical questions for 2026 and beyond.
+
+Chapters:
+1. Act 1: Beyond Carbon — Concave Fragility &amp; Four Distinct Constructs: Explains why non-substitutable ecosystem functions create nonlinear fragility and sovereign CDS sensitivity, and why researchers must separate dependence, impact, regulation, and natural protection (Giglio et al., 2024) (Giglio et al., 2025) (Garel et al., 2026).
+2. Act 2: Equities, Commodities, Bonds &amp; Tail-Risk Pricing: Contrasts biodiversity news hedging, water-driven downside risk without average equity premia, post-Kunming corporate footprint and agricultural spot premia, acute bond widening, crash risk, and CoVaR spillovers (Giglio et al., 2026) (Garel et al., 2026) (Garel et al., 2024) (Guidolin &amp; Pedio, 2026) (Cherief et al., 2023) (Bassen et al., 2024) (Garcia‐Jorcano &amp; Sanchis‐Marco, 2026).
+3. Act 3: Mangroves, Protected Areas &amp; Project Finance in Vanishing Forests: Examines salience-triggered mangrove pricing in coastal Florida housing, output contraction at US plants near new protected areas, and policy-contingent loan spreads in global project finance (Liu et al., 2026) (Akbari et al., 2026) (Cojoianu et al., 2026).
+4. Act 4: Does Conservation Financing Work, Methodological Traps &amp; Open Gaps: Evaluates the mixed ecological payoff of EUR 4.47 billion in European Union biodiversity grants, flags invalid empirical shortcuts, and lays out four discriminating tests on insurance spillovers, cash-flow versus discount-rate decomposition, lender sorting, and pre-storm commercial property protection (Poyser, 2026) (Garel et al., 2026) (Cojoianu et al., 2026) (Liu et al., 2026).
+
+Featured papers: Giglio et al. (2024); Giglio et al. (2025); Giglio et al. (2026); Garel et al. (2026); Garel et al. (2024); Guidolin &amp; Pedio (2026); Cherief et al. (2023); Bassen et al. (2024); Garcia‐Jorcano &amp; Sanchis‐Marco (2026); Liu et al. (2026); Akbari et al. (2026); Cojoianu et al. (2026); Poyser (2026).
+
+Study aid anchored in the Zotero Research Intelligence library; verify numbers against primary PDFs.</description>
+      <guid isPermaLink="false">frontier-seminar-07b-nature-and-biodiversity-2026-12-22</guid>
+      <pubDate>Tue, 22 Dec 2026 16:00:00 GMT</pubDate>
+      <enclosure url="https://github.com/timverheyden/study-audio/releases/download/v2-2026-12/frontier-08-nature-and-biodiversity.mp3" type="audio/mpeg" length="15822577"/>
+      <itunes:duration>00:18:50</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:episode>9</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Ep 09 — Impact &amp; Stewardship: Exit vs. Voice, Additionality, Green Bonds, and the Plumbing of Proxy Voting</title>
+      <itunes:title>Ep 09 — Impact &amp; Stewardship: Exit vs. Voice, Additionality, Green Bonds, and the Plumbing of Proxy Voting</itunes:title>
+      <itunes:subtitle>Kolbel et al. (2020); Berk &amp; van Binsbergen (2025); Hartzmark &amp; Shue (2026); Heath et al. (2023); Oehmke &amp; Opp (2025); Broccardo et al. (2022). A seminar deep-dive into when sustainable finance actually changes real-world corporate conduct versu</itunes:subtitle>
+      <description>A seminar deep-dive into when sustainable finance actually changes real-world corporate conduct versus merely reshuffling asset ownership. We move from divestment calibrations and counterproductive impact elasticity to green bonds, bank lending, private-market frictions, plant-level activist campaigns, and the 2025–2026 proxy-voting plumbing revolution.
+
+Chapters:
+1. Act 1: The Additionality Illusion and Counterproductive Divestment: Separating company impact from investor impact, calibrating the 0.44 basis-point divestment limit, and explaining why raising brown firms' financing costs can increase emissions intensity (Kolbel et al., 2020) (Berk &amp; van Binsbergen, 2025) (Hartzmark &amp; Shue, 2026) (Heath et al., 2023).
+2. Act 2: Theory of Real Impact — Broad Mandates, Tilting, and Exit vs. Voice: Examining financing-constraint additionality, conditional tilting, why shareholder voice beats exit by orders of magnitude, and when citizen elections offset or punish shareholder democracy (Oehmke &amp; Opp, 2025) (Edmans et al., 2022) (Broccardo et al., 2022) (Döttling et al., 2026).
+3. Act 3: Green Bonds and the Bank Lending Channel: Juxtaposing early green-bond signaling against post-2019 global evidence, alongside why SBTi-committed banks shrink brown credit without cutting emissions while glossy green banks lend more to weak brown borrowers (Flammer, 2021) (Aswani &amp; Rajgopal, 2026) (Kacperczyk &amp; Peydró, 2026) (Giannetti et al., 2026).
+4. Act 4: Impact Capital, Blended Finance, and Private-Market Strategic Delay: Quantifying LPs' 2.5 to 3.7 percentage point IRR sacrifice, IFC blended-finance subsidies, commercial co-investment overlap, and the dynamic bargaining option that delays private-firm cleanup (Barber et al., 2021) (Cole et al., 2026) (Flammer et al., 2026) (Gupta et al., 2026).
+5. Act 5: Plant-Level Stewardship and the 2025–2026 Voting Plumbing Frontier: Contrasting causal plant-level toxic cuts and profitability trade-offs with voting choice, securities-lending distortions, mirror-voting recounts, public rationales, and state anti-ESG vote collapses (Naaraayanan et al., 2026) (Malenko &amp; Malenko, 2026) (Levit &amp; Nurisso, 2026) (Houston et al., 2026).
+
+Featured papers: Kolbel et al. (2020); Berk &amp; van Binsbergen (2025); Hartzmark &amp; Shue (2026); Heath et al. (2023); Oehmke &amp; Opp (2025); Broccardo et al. (2022); Döttling et al. (2026); Flammer (2021); Aswani &amp; Rajgopal (2026); Kacperczyk &amp; Peydró (2026); Giannetti et al. (2026); Barber et al. (2021); Gupta et al. (2026); Naaraayanan et al. (2026); Houston et al. (2026).
+
+Study aid anchored in the Zotero Research Intelligence library; verify numbers against primary PDFs.</description>
+      <guid isPermaLink="false">frontier-seminar-08-impact-and-stewardship-2026-12-22</guid>
+      <pubDate>Tue, 22 Dec 2026 17:00:00 GMT</pubDate>
+      <enclosure url="https://github.com/timverheyden/study-audio/releases/download/v2-2026-12/frontier-09-impact-and-stewardship.mp3" type="audio/mpeg" length="17197673"/>
+      <itunes:duration>00:20:28</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:episode>10</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Ep 10 — Policy &amp; Regulation: Carbon Taxes vs. Green Finance, Benchmark Slack, Leakage, and Political Economy</title>
+      <itunes:title>Ep 10 — Policy &amp; Regulation: Carbon Taxes vs. Green Finance, Benchmark Slack, Leakage, and Political Economy</itunes:title>
+      <itunes:subtitle>Starks (2023); Pedersen (2026); Oehmke &amp; Opp (2025); Biais &amp; Landier (2026); Oehmke &amp; Opp (2026); Smith (2026). Alex and Claire unpack why voluntary green finance implies only a USD 4 per ton carbon price and explore how commitment traps, bank c</itunes:subtitle>
+      <description>Alex and Claire unpack why voluntary green finance implies only a USD 4 per ton carbon price and explore how commitment traps, bank capital rules, disclosure mandates, EU benchmark slack, and cross-border leakage shape real climate outcomes. Along the way, they trace how shareholder governance collides with citizen politics and highlight the sharpest open empirical tests for the 2025–2026 policy wave.
+
+Chapters:
+1. Act 1: Carbon Pricing vs. Green Finance Wedges: Separating pecuniary value from nonpecuniary values, quantifying Pedersen's sustainable discount rate gap against observed markets, and deriving strict impact and joint-market conditions (Starks, 2023) (Pedersen, 2026) (Oehmke &amp; Opp, 2025) (Hakenes &amp; Schliephake, 2026).
+2. Act 2: Policy Credibility Traps &amp; Prudential Paradoxes: How limited government commitment breeds multiple equilibria, how ex-ante energy scenarios map US policy menus, and why green capital rules can crowd out clean loans yet make carbon taxes credible (Biais &amp; Landier, 2026) (Bistline et al., 2024) (Oehmke &amp; Opp, 2026).
+3. Act 3: Disclosure Mandates, Assurance Gaps &amp; Benchmark Slack: Balancing inverse-U climate-beta disclosure welfare against SEC restatement scrutiny, assurance blind spots, SFDR reporting-versus-coverage gaps, and extreme EU CTB/PAB optimization slack (Smith, 2026) (Aobdia et al., 2025) (Peng et al., 2026) (Fiore et al., 2026) (Jacob et al., 2026).
+4. Act 4: Leakage, Rate-Based Carbon Trading &amp; Fund-Name Shocks: Examining cross-border syndicated-loan leakage versus BIS aggregates, high-efficiency coal expansion under China's rate-based ETS, and realized fund renaming under ESMA guidelines (Benincasa et al., 2026) (Zhang &amp; Almond, 2026) (Jacob et al., 2024) (Ludwig et al., 2025).
+5. Act 5: Market Governance, Citizen Backlash &amp; Open Frontiers: Linking pro-social price informativeness to citizen-versus-shareholder backlash, skill-biased political cleavages, and the next wave of threshold and policy-repeal tests (Chen et al., 2024) (Döttling et al., 2026) (Dávila-Fernández et al., 2024).
+
+Featured papers: Starks (2023); Pedersen (2026); Oehmke &amp; Opp (2025); Biais &amp; Landier (2026); Oehmke &amp; Opp (2026); Smith (2026); Jacob et al. (2026); Fiore et al. (2026); Ludwig et al. (2025); Benincasa et al. (2026); Zhang &amp; Almond (2026); Döttling et al. (2026); Dávila-Fernández et al. (2024).
+
+Study aid anchored in the Zotero Research Intelligence library; verify numbers against primary PDFs.</description>
+      <guid isPermaLink="false">frontier-seminar-09-policy-and-regulation-2026-12-22</guid>
+      <pubDate>Tue, 22 Dec 2026 18:00:00 GMT</pubDate>
+      <enclosure url="https://github.com/timverheyden/study-audio/releases/download/v2-2026-12/frontier-10-policy-and-regulation.mp3" type="audio/mpeg" length="15896097"/>
+      <itunes:duration>00:18:55</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:episode>11</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
     </item>
   </channel>
 </rss>
