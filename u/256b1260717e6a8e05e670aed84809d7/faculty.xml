@@ -17,7 +17,7 @@
     <itunes:category text="Education"/>
     <itunes:image href="https://raw.githubusercontent.com/timverheyden/study-audio/main/u/256b1260717e6a8e05e670aed84809d7/covers/frontier-seminar.jpg"/>
     <atom:link href="https://raw.githubusercontent.com/timverheyden/study-audio/main/u/256b1260717e6a8e05e670aed84809d7/faculty.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Tue, 22 Dec 2026 11:45:56 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 17:09:10 GMT</lastBuildDate>
     <item>
       <title>Ep 00 — The Big Picture: Complete Architecture of Sustainable Finance Research (2026)</title>
       <itunes:title>Ep 00 — The Big Picture: Complete Architecture of Sustainable Finance Research (2026)</itunes:title>
@@ -34,10 +34,10 @@ Chapters:
 Featured papers: Starks (2023); Pástor et al. (2022); van der Beck (2026); Eskildsen et al. (2026); Eskildsen et al. (2026); Aswani et al. (2024); Zhang (2025); Berg et al. (2022); Azarmsa &amp; Shapiro (2026); Seltzer et al. (2026); Berg et al. (2026); Schimanski et al. (2026); Garel et al. (2026); Berk &amp; van Binsbergen (2025); Hartzmark &amp; Shue (2026); Pedersen (2026); Oehmke &amp; Opp (2026).
 
 Study aid anchored in the Zotero Research Intelligence library; verify numbers against primary PDFs.</description>
-      <guid isPermaLink="false">frontier-seminar-overall-2026-12-22</guid>
-      <pubDate>Tue, 22 Dec 2026 08:00:00 GMT</pubDate>
-      <enclosure url="https://github.com/timverheyden/study-audio/releases/download/v2-2026-12/frontier-00-the-big-picture.mp3" type="audio/mpeg" length="24262519"/>
-      <itunes:duration>00:28:53</itunes:duration>
+      <guid isPermaLink="false">frontier-seminar-overall-2026-12-26-v2</guid>
+      <pubDate>Sat, 26 Dec 2026 17:10:00 GMT</pubDate>
+      <enclosure url="https://github.com/timverheyden/study-audio/releases/download/v2-2026-12/frontier-02-risk-and-credit-v2.mp3" type="audio/mpeg" length="10947590"/>
+      <itunes:duration>00:13:02</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
       <itunes:episode>1</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
@@ -58,10 +58,10 @@ Chapters:
 Featured papers: Pástor et al. (2022); Pástor et al. (2024); van der Beck (2026); Eskildsen et al. (2026); Eskildsen et al. (2026); D’Amico et al. (2026); Bolton &amp; Kacperczyk (2021); Zhang (2025); Kacperczyk (2026); Garleanu &amp; Pedersen (2025); Guidolin &amp; Pedio (2026); Pedersen et al. (2021); Leote de Carvalho &amp; Lagarde (2025); Carta et al. (2024).
 
 Study aid anchored in the Zotero Research Intelligence library; verify numbers against primary PDFs.</description>
-      <guid isPermaLink="false">frontier-seminar-01-returns-and-portfolios-2026-12-22</guid>
-      <pubDate>Tue, 22 Dec 2026 09:00:00 GMT</pubDate>
-      <enclosure url="https://github.com/timverheyden/study-audio/releases/download/v2-2026-12/frontier-01-returns-and-portfolios.mp3" type="audio/mpeg" length="17946281"/>
-      <itunes:duration>00:21:22</itunes:duration>
+      <guid isPermaLink="false">frontier-seminar-01-returns-and-portfolios-2026-12-26-v2</guid>
+      <pubDate>Sat, 26 Dec 2026 17:10:00 GMT</pubDate>
+      <enclosure url="https://github.com/timverheyden/study-audio/releases/download/v2-2026-12/frontier-02-risk-and-credit-v2.mp3" type="audio/mpeg" length="10947590"/>
+      <itunes:duration>00:13:02</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
       <itunes:episode>2</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
@@ -82,10 +82,10 @@ Chapters:
 Featured papers: Seltzer et al. (2026); Ilhan et al. (2021); Sautner et al. (2023); Wang et al. (2026); Kacperczyk &amp; Peydró (2026); Giannetti et al. (2026); Jung et al. (2026); Vozian et al. (2026); Flammer (2021); Aswani &amp; Rajgopal (2026); Feldhutter et al. (2024); Rischen &amp; Hagen (2026).
 
 Study aid anchored in the Zotero Research Intelligence library; verify numbers against primary PDFs.</description>
-      <guid isPermaLink="false">frontier-seminar-02-risk-and-credit-2026-12-22</guid>
-      <pubDate>Tue, 22 Dec 2026 10:00:00 GMT</pubDate>
-      <enclosure url="https://github.com/timverheyden/study-audio/releases/download/v2-2026-12/frontier-02-risk-and-credit.mp3" type="audio/mpeg" length="17241899"/>
-      <itunes:duration>00:20:32</itunes:duration>
+      <guid isPermaLink="false">frontier-seminar-02-risk-and-credit-2026-12-26-v2</guid>
+      <pubDate>Sat, 26 Dec 2026 17:10:00 GMT</pubDate>
+      <enclosure url="https://github.com/timverheyden/study-audio/releases/download/v2-2026-12/frontier-02-risk-and-credit-v2.mp3" type="audio/mpeg" length="10947590"/>
+      <itunes:duration>00:13:02</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
       <itunes:episode>3</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
