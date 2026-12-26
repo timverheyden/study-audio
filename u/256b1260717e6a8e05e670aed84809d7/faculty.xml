@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
   <channel>
     <title>Sustainable Finance Frontier Seminar</title>
     <link>https://github.com/timverheyden/study-audio</link>
@@ -14,10 +14,10 @@
     <itunes:explicit>no</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <itunes:type>serial</itunes:type>
-    <itunes:category text="Education"/>
-    <itunes:image href="https://raw.githubusercontent.com/timverheyden/study-audio/main/u/256b1260717e6a8e05e670aed84809d7/covers/frontier-seminar.jpg"/>
-    <atom:link href="https://raw.githubusercontent.com/timverheyden/study-audio/main/u/256b1260717e6a8e05e670aed84809d7/faculty.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sat, 26 Dec 2026 20:16:16 GMT</lastBuildDate>
+    <itunes:category text="Education" />
+    <itunes:image href="https://raw.githubusercontent.com/timverheyden/study-audio/main/u/256b1260717e6a8e05e670aed84809d7/covers/frontier-seminar.jpg" />
+    <atom:link href="https://raw.githubusercontent.com/timverheyden/study-audio/main/u/256b1260717e6a8e05e670aed84809d7/faculty.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Sat, 26 Dec 2026 20:24:39 GMT</lastBuildDate>
     <item>
       <title>Ep 00 — The Big Picture: Complete Architecture of Sustainable Finance Research (2026)</title>
       <itunes:title>Ep 00 — The Big Picture: Complete Architecture of Sustainable Finance Research (2026)</itunes:title>
@@ -35,9 +35,9 @@ Featured papers: Starks (2023); Pástor et al. (2022); van der Beck (2026); Eski
 
 Study aid anchored in the Zotero Research Intelligence library; verify numbers against primary PDFs.</description>
       <guid isPermaLink="false">frontier-seminar-overall-2026-12-26-v2</guid>
-      <pubDate>Sat, 26 Dec 2026 17:20:00 GMT</pubDate>
-      <enclosure url="https://github.com/timverheyden/study-audio/releases/download/v2-2026-12/frontier-04-companies-and-supply-chains-v2.mp3" type="audio/mpeg" length="10349306"/>
-      <itunes:duration>00:12:19</itunes:duration>
+      <pubDate>Sat, 26 Dec 2026 17:00:00 GMT</pubDate>
+      <enclosure url="https://github.com/timverheyden/study-audio/releases/download/v2-2026-12/frontier-00-the-big-picture-v2.mp3" type="audio/mpeg" length="11950748" />
+      <itunes:duration>00:14:14</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
       <itunes:episode>1</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
@@ -59,9 +59,9 @@ Featured papers: Pástor et al. (2022); Pástor et al. (2024); van der Beck (202
 
 Study aid anchored in the Zotero Research Intelligence library; verify numbers against primary PDFs.</description>
       <guid isPermaLink="false">frontier-seminar-01-returns-and-portfolios-2026-12-26-v2</guid>
-      <pubDate>Sat, 26 Dec 2026 17:20:00 GMT</pubDate>
-      <enclosure url="https://github.com/timverheyden/study-audio/releases/download/v2-2026-12/frontier-04-companies-and-supply-chains-v2.mp3" type="audio/mpeg" length="10349306"/>
-      <itunes:duration>00:12:19</itunes:duration>
+      <pubDate>Sat, 26 Dec 2026 17:05:00 GMT</pubDate>
+      <enclosure url="https://github.com/timverheyden/study-audio/releases/download/v2-2026-12/frontier-01-returns-and-portfolios-v2.mp3" type="audio/mpeg" length="11043058" />
+      <itunes:duration>00:13:09</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
       <itunes:episode>2</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
@@ -83,9 +83,9 @@ Featured papers: Seltzer et al. (2026); Ilhan et al. (2021); Sautner et al. (202
 
 Study aid anchored in the Zotero Research Intelligence library; verify numbers against primary PDFs.</description>
       <guid isPermaLink="false">frontier-seminar-02-risk-and-credit-2026-12-26-v2</guid>
-      <pubDate>Sat, 26 Dec 2026 17:20:00 GMT</pubDate>
-      <enclosure url="https://github.com/timverheyden/study-audio/releases/download/v2-2026-12/frontier-04-companies-and-supply-chains-v2.mp3" type="audio/mpeg" length="10349306"/>
-      <itunes:duration>00:12:19</itunes:duration>
+      <pubDate>Sat, 26 Dec 2026 17:10:00 GMT</pubDate>
+      <enclosure url="https://github.com/timverheyden/study-audio/releases/download/v2-2026-12/frontier-02-risk-and-credit-v2.mp3" type="audio/mpeg" length="10947590" />
+      <itunes:duration>00:13:02</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
       <itunes:episode>3</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
@@ -107,9 +107,9 @@ Featured papers: Starks (2023); Pástor et al. (2021); Pástor et al. (2022); Ha
 
 Study aid anchored in the Zotero Research Intelligence library; verify numbers against primary PDFs.</description>
       <guid isPermaLink="false">frontier-seminar-03-preferences-and-flows-2026-12-26-v2</guid>
-      <pubDate>Sat, 26 Dec 2026 17:20:00 GMT</pubDate>
-      <enclosure url="https://github.com/timverheyden/study-audio/releases/download/v2-2026-12/frontier-04-companies-and-supply-chains-v2.mp3" type="audio/mpeg" length="10349306"/>
-      <itunes:duration>00:12:19</itunes:duration>
+      <pubDate>Sat, 26 Dec 2026 17:15:00 GMT</pubDate>
+      <enclosure url="https://github.com/timverheyden/study-audio/releases/download/v2-2026-12/frontier-03-preferences-and-flows-v2.mp3" type="audio/mpeg" length="12306956" />
+      <itunes:duration>00:14:39</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
       <itunes:episode>4</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
@@ -131,7 +131,7 @@ Featured papers: Barrot &amp; Sauvagnat (2016); Lin et al. (2025); Shi et al. (2
 Study aid anchored in the Zotero Research Intelligence library; verify numbers against primary PDFs.</description>
       <guid isPermaLink="false">frontier-seminar-04-companies-and-supply-chains-2026-12-26-v2</guid>
       <pubDate>Sat, 26 Dec 2026 17:20:00 GMT</pubDate>
-      <enclosure url="https://github.com/timverheyden/study-audio/releases/download/v2-2026-12/frontier-04-companies-and-supply-chains-v2.mp3" type="audio/mpeg" length="10349306"/>
+      <enclosure url="https://github.com/timverheyden/study-audio/releases/download/v2-2026-12/frontier-04-companies-and-supply-chains-v2.mp3" type="audio/mpeg" length="10349306" />
       <itunes:duration>00:12:19</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
       <itunes:episode>5</itunes:episode>
@@ -155,7 +155,7 @@ Featured papers: Berg et al. (2022); Berg et al. (2024); Avramov et al. (2022); 
 Study aid anchored in the Zotero Research Intelligence library; verify numbers against primary PDFs.</description>
       <guid isPermaLink="false">frontier-seminar-05-data-and-measurement-2026-12-22</guid>
       <pubDate>Tue, 22 Dec 2026 13:00:00 GMT</pubDate>
-      <enclosure url="https://github.com/timverheyden/study-audio/releases/download/v2-2026-12/frontier-05-data-and-measurement.mp3" type="audio/mpeg" length="17049920"/>
+      <enclosure url="https://github.com/timverheyden/study-audio/releases/download/v2-2026-12/frontier-05-data-and-measurement.mp3" type="audio/mpeg" length="17049920" />
       <itunes:duration>00:20:18</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
       <itunes:episode>6</itunes:episode>
@@ -179,7 +179,7 @@ Featured papers: Kampmann et al. (2026); Klein et al. (2026); Jiang et al. (2025
 Study aid anchored in the Zotero Research Intelligence library; verify numbers against primary PDFs.</description>
       <guid isPermaLink="false">frontier-seminar-06-climate-transition-2026-12-22</guid>
       <pubDate>Tue, 22 Dec 2026 14:00:00 GMT</pubDate>
-      <enclosure url="https://github.com/timverheyden/study-audio/releases/download/v2-2026-12/frontier-06-climate-transition.mp3" type="audio/mpeg" length="16972744"/>
+      <enclosure url="https://github.com/timverheyden/study-audio/releases/download/v2-2026-12/frontier-06-climate-transition.mp3" type="audio/mpeg" length="16972744" />
       <itunes:duration>00:20:12</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
       <itunes:episode>7</itunes:episode>
@@ -203,7 +203,7 @@ Featured papers: Hong et al. (2020); Bernstein et al. (2019); Liu et al. (2026);
 Study aid anchored in the Zotero Research Intelligence library; verify numbers against primary PDFs.</description>
       <guid isPermaLink="false">frontier-seminar-07a-physical-risk-2026-12-22</guid>
       <pubDate>Tue, 22 Dec 2026 15:00:00 GMT</pubDate>
-      <enclosure url="https://github.com/timverheyden/study-audio/releases/download/v2-2026-12/frontier-07-physical-risk.mp3" type="audio/mpeg" length="16897413"/>
+      <enclosure url="https://github.com/timverheyden/study-audio/releases/download/v2-2026-12/frontier-07-physical-risk.mp3" type="audio/mpeg" length="16897413" />
       <itunes:duration>00:20:07</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
       <itunes:episode>8</itunes:episode>
@@ -226,7 +226,7 @@ Featured papers: Giglio et al. (2024); Giglio et al. (2025); Giglio et al. (2026
 Study aid anchored in the Zotero Research Intelligence library; verify numbers against primary PDFs.</description>
       <guid isPermaLink="false">frontier-seminar-07b-nature-and-biodiversity-2026-12-22</guid>
       <pubDate>Tue, 22 Dec 2026 16:00:00 GMT</pubDate>
-      <enclosure url="https://github.com/timverheyden/study-audio/releases/download/v2-2026-12/frontier-08-nature-and-biodiversity.mp3" type="audio/mpeg" length="15822577"/>
+      <enclosure url="https://github.com/timverheyden/study-audio/releases/download/v2-2026-12/frontier-08-nature-and-biodiversity.mp3" type="audio/mpeg" length="15822577" />
       <itunes:duration>00:18:50</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
       <itunes:episode>9</itunes:episode>
@@ -250,7 +250,7 @@ Featured papers: Kolbel et al. (2020); Berk &amp; van Binsbergen (2025); Hartzma
 Study aid anchored in the Zotero Research Intelligence library; verify numbers against primary PDFs.</description>
       <guid isPermaLink="false">frontier-seminar-08-impact-and-stewardship-2026-12-22</guid>
       <pubDate>Tue, 22 Dec 2026 17:00:00 GMT</pubDate>
-      <enclosure url="https://github.com/timverheyden/study-audio/releases/download/v2-2026-12/frontier-09-impact-and-stewardship.mp3" type="audio/mpeg" length="17197673"/>
+      <enclosure url="https://github.com/timverheyden/study-audio/releases/download/v2-2026-12/frontier-09-impact-and-stewardship.mp3" type="audio/mpeg" length="17197673" />
       <itunes:duration>00:20:28</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
       <itunes:episode>10</itunes:episode>
@@ -274,7 +274,7 @@ Featured papers: Starks (2023); Pedersen (2026); Oehmke &amp; Opp (2025); Biais 
 Study aid anchored in the Zotero Research Intelligence library; verify numbers against primary PDFs.</description>
       <guid isPermaLink="false">frontier-seminar-09-policy-and-regulation-2026-12-22</guid>
       <pubDate>Tue, 22 Dec 2026 18:00:00 GMT</pubDate>
-      <enclosure url="https://github.com/timverheyden/study-audio/releases/download/v2-2026-12/frontier-10-policy-and-regulation.mp3" type="audio/mpeg" length="15896097"/>
+      <enclosure url="https://github.com/timverheyden/study-audio/releases/download/v2-2026-12/frontier-10-policy-and-regulation.mp3" type="audio/mpeg" length="15896097" />
       <itunes:duration>00:18:55</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
       <itunes:episode>11</itunes:episode>
